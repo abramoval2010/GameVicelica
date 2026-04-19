@@ -4,7 +4,7 @@ from typing import Set, List, Optional
 
 
 class HangmanGame:
-    """Класс игры Виселица"""
+    """Класс игры Виселица - сохранение"""
 
     # Стадии виселицы (визуальное представление прогресса)
     HANGMAN_STAGES = [
